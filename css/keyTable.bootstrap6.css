@@ -27,6 +27,6 @@ div.dtk-focus-alt table.dataTable tbody td.focus {
 }
 
 :root {
-  --dtkt-focus_outline-color: #0d6efd;
-  --dtkt-focus_outline-color-selected: rgb(1, 66, 162);
+  --dtkt-focus_outline-color: var(--bs-primary-base);
+  --dtkt-focus_outline-color-selected: var(--bs-info-base);
 }

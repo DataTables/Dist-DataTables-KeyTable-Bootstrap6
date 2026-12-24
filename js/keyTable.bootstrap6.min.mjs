@@ -1,4 +1,4 @@
-/*! KeyTable Bootstrap 5 styling 3.1.2 for DataTables
+/*! KeyTable Bootstrap 6 styling 3.1.2 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
-import DataTable from"datatables.net-bs6";import KeyTable from"datatables.net-keytable";export default DataTable;
+import DataTable from"datatables.net-bs";import KeyTable from"datatables.net-keytable";export default DataTable;
